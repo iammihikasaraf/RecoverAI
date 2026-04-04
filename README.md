@@ -83,6 +83,70 @@ Core Capabilities
 
 ---
 
+Prerequisites
+
+| Tool | Version | Install Guide |
+|------|---------|---------------|
+| *Flutter SDK* | ≥ 3.11.3 | [flutter.dev/get-started/install](https://docs.flutter.dev/get-started/install) |
+| *Dart SDK* | Bundled with Flutter | — |
+| *Chrome* | Latest | Required for running the web prototype |
+| *Git* | Any recent version | [git-scm.com](https://git-scm.com/) |
+
+> *Note:* For the current web prototype, Chrome is sufficient. Android Studio / Xcode are only needed if you plan to run on a physical device or emulator.
+
+Verify your setup:
+
+bash
+flutter doctor
+
+
+---
+
+## Setup
+
+### 1. Clone the repository
+bash
+git clone https://github.com/iammihikasaraf/RecoverAI.git
+cd RecoverAI
+
+### 2. Install dependencies
+bash
+flutter pub get
+
+### 3. Firebase Configuration
+The project uses *Firebase Core* and *Cloud Firestore*. A firebase_options.dart file is already included under lib/.
+- If you are running with the existing configuration, *no extra setup is needed*.
+- If you need to set up a new Firebase project:
+  1. Create a project at [console.firebase.google.com](https://console.firebase.google.com/).
+  2. Enable *Cloud Firestore* in the Firebase console.
+  3. Run the FlutterFire CLI to generate new config:
+     bash
+     dart pub global activate flutterfire_cli
+     flutterfire configure
+     
+---
+
+## How to Run
+
+### Run on Chrome (Recommended Web Prototype)
+To launch the app with web renderer (CanvasKit or HTML):
+bash
+flutter run -d chrome
+
+### Run on a connected Android device / emulator
+bash
+flutter run -d android
+
+### Run on iOS simulator (macOS only)
+bash
+flutter run -d ios
+
+### Build a release web bundle
+bash
+flutter build web
+
+---
+
 ## Workflow
 * Patient logs symptoms & completes tasks
 * Data is stored and synced in real time
