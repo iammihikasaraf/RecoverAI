@@ -109,7 +109,7 @@ Core Capabilities
 
 ## Team Members
 
-Mihika Saraf
-Shagun Pathak
++ Mihika Saraf
++ Shagun Pathak
 
 ---
