@@ -83,7 +83,7 @@ Core Capabilities
 
 ---
 
-Prerequisites
+## Prerequisites
 
 | Tool | Version | Install Guide |
 |------|---------|---------------|
@@ -105,16 +105,22 @@ flutter doctor
 ## Setup
 
 ### 1. Clone the repository
+
 bash
 git clone https://github.com/iammihikasaraf/RecoverAI.git
 cd RecoverAI
 
+
 ### 2. Install dependencies
+
 bash
 flutter pub get
 
+
 ### 3. Firebase Configuration
+
 The project uses *Firebase Core* and *Cloud Firestore*. A firebase_options.dart file is already included under lib/.
+
 - If you are running with the existing configuration, *no extra setup is needed*.
 - If you need to set up a new Firebase project:
   1. Create a project at [console.firebase.google.com](https://console.firebase.google.com/).
@@ -124,26 +130,36 @@ The project uses *Firebase Core* and *Cloud Firestore*. A firebase_options.dart 
      dart pub global activate flutterfire_cli
      flutterfire configure
      
+
 ---
 
 ## How to Run
 
 ### Run on Chrome (Recommended Web Prototype)
+
 To launch the app with web renderer (CanvasKit or HTML):
+
 bash
 flutter run -d chrome
 
+
 ### Run on a connected Android device / emulator
+
 bash
 flutter run -d android
 
+
 ### Run on iOS simulator (macOS only)
+
 bash
 flutter run -d ios
 
+
 ### Build a release web bundle
+
 bash
 flutter build web
+
 
 ---
 
